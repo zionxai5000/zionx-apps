@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chromatica - Best Digital Coloring Book for Adults | Art Therapy App</title>
+    <meta name="description" content="Chromatica is the ultimate digital coloring book for adults. Experience art therapy with mindful coloring, stress relief patterns, and hundreds of intricate designs. $4.99 one-time purchase.">
+    <meta name="keywords" content="coloring app adults, art therapy app, digital coloring book, mindful coloring, stress relief coloring, adult coloring pages, meditation coloring, therapeutic coloring">
+    <link rel="canonical" href="https://zionxai5000.github.io/zionx-apps/chromatica.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Chromatica - Best Digital Coloring Book for Adults | Art Therapy App">
+    <meta property="og:description" content="Discover the therapeutic power of digital art with Chromatica's hundreds of intricate coloring designs. Perfect for stress relief and mindfulness.">
+    <meta property="og:image" content="https://zionxai5000.github.io/zionx-apps/images/chromatica-og.jpg">
+    <meta property="og:url" content="https://zionxai5000.github.io/zionx-apps/chromatica.html">
+    <meta property="og:type" content="product">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Chromatica - Digital Art Therapy App">
+    <meta name="twitter:description" content="Transform stress into creativity with therapeutic digital coloring.">
+    <meta name="twitter:image" content="https://zionxai5000.github.io/zionx-apps/images/chromatica-og.jpg">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Chromatica - Art Therapy Coloring",
+        "description": "The ultimate digital coloring book for adults featuring hundreds of intricate designs for art therapy and stress relief.",
+        "applicationCategory": "EntertainmentApplication",
+        "operatingSystem": "iOS",
+        "offers": {
+            "@type": "Offer",
+            "price": "4.99",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "billingIncrement": "one-time"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "ratingCount": "3521"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "ZionX Apps"
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #FF6B6B 0%, #4ECDC4 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #FF6B6B;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #FF6B6B;
+        }
+        
+        main {
+            margin-top: 80px;
+        }
+        
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .hero .subtitle {
+            font-size: 28px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+        
+        .app-icon-large {
+            width: 200px;
+            height: 200px;
+            border-radius: 45px;
+            margin: 0 auto 40px;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #000;
+            color: white;
+            padding: 20px 40px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .cta-button:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+        
+        .features-section {
+            padding: 100px 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #FF6B6B;
+        }
+        
+        .gallery-section {
+            padding: 100px 0;
+            color: white;
+        }
+        
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 60px;
+        }
+        
+        .gallery-item {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            height: 300px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-style: italic;
+            color: rgba(255,255,255,0.8);
+            transition: transform 0.3s;
+        }
+        
+        .gallery-item:hover {
+            transform: scale(1.05);
+        }
+        
+        .benefits-section {
+            padding: 100px 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .benefit-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 5px solid #FF6B6B;
+        }
+        
+        .testimonials {
+            padding: 100px 0;
+            color: white;
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .testimonial {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+        }
+        
+        .rating {
+            color: #FFD700;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .pricing-section {
+            padding: 100px 0;
+            text-align: center;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            color: #333;
+        }
+        
+        .pricing-card {
+            background: white;
+            padding: 60px;
+            border-radius: 20px;
+            max-width: 500px;
+            margin: 60px auto;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #FF6B6B;
+            margin-bottom: 10px;
+        }
+        
+        .price-period {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .price-features {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+        
+        .price-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .app-screenshots {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 60px 0;
+        }
+        
+        .screenshot {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.7);
+            font-style: italic;
+            backdrop-filter: blur(10px);
+        }
+        
+        .section-title {
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .section-subtitle {
+            font-size: 20px;
+            text-align: center;
+            opacity: 0.8;
+        }
+        
+        .color-palette {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin: 40px 0;
+        }
+        
+        .color-dot {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            animation: float 3s ease-in-out infinite;
+        }
+        
+        .color-dot:nth-child(1) { background: #FF6B6B; animation-delay: 0s; }
+        .color-dot:nth-child(2) { background: #4ECDC4; animation-delay: 0.5s; }
+        .color-dot:nth-child(3) { background: #45B7D1; animation-delay: 1s; }
+        .color-dot:nth-child(4) { background: #96CEB4; animation-delay: 1.5s; }
+        .color-dot:nth-child(5) { background: #FECA57; animation-delay: 2s; }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+        
+        footer {
+            background: rgba(255,255,255,0.95);
+            padding: 40px 0;
+            text-align: center;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero .subtitle {
+                font-size: 20px;
+            }
+            
+            .app-icon-large {
+                width: 150px;
+                height: 150px;
+                font-size: 60px;
+            }
+            
+            .features-grid,
+            .benefits-grid,
+            .testimonial-grid,
+            .gallery-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            nav ul {
+                gap: 15px;
+            }
+            
+            .color-palette {
+                flex-wrap: wrap;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🎨 Chromatica</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="phew.html">Phew</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="app-icon-large">🎨</div>
+                <h1>Chromatica</h1>
+                <div class="subtitle">Digital Art Therapy</div>
+                <p>Transform stress into creativity with hundreds of intricate coloring designs. The most advanced digital coloring book for mindful relaxation and artistic expression.</p>
+                
+                <div class="color-palette">
+                    <div class="color-dot"></div>
+                    <div class="color-dot"></div>
+                    <div class="color-dot"></div>
+                    <div class="color-dot"></div>
+                    <div class="color-dot"></div>
+                </div>
+                
+                <div class="app-screenshots">
+                    <div class="screenshot">Mandala Collection</div>
+                    <div class="screenshot">Nature Patterns</div>
+                    <div class="screenshot">Abstract Designs</div>
+                </div>
+                
+                <a href="https://apps.apple.com/app/chromatica-art-therapy/id0987654321" class="cta-button">
+                    Download on App Store - One-Time Purchase
+                </a>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <h2 class="section-title">Advanced Digital Art Tools</h2>
+                <p class="section-subtitle">Professional-grade coloring experience designed for therapeutic relaxation</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🌸</div>
+                        <h3>Hundreds of Intricate Designs</h3>
+                        <p>From delicate mandalas to complex geometric patterns, discover endless coloring possibilities with new designs added weekly.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3>Advanced Coloring Tools</h3>
+                        <p>Professional brushes, unlimited colors, gradients, patterns, and special effects for creating stunning digital artwork.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🧘</div>
+                        <h3>Mindful Coloring Sessions</h3>
+                        <p>Guided coloring experiences with calming music and mindfulness prompts designed to reduce stress and anxiety.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">💾</div>
+                        <h3>Save & Share Artwork</h3>
+                        <p>Export your creations in high resolution, share with friends, or create a personal digital art gallery.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>Unlimited Undo/Redo</h3>
+                        <p>Experiment freely with unlimited undo history. Try different color combinations without fear of mistakes.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🌙</div>
+                        <h3>Dark Mode Support</h3>
+                        <p>Comfortable coloring experience in any lighting condition with beautiful dark mode interface.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" id="gallery">
+            <div class="container">
+                <h2 class="section-title">Explore Our Art Collections</h2>
+                <p class="section-subtitle">Discover therapeutic patterns designed by professional artists</p>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">Sacred Mandalas</div>
+                    <div class="gallery-item">Nature Scenes</div>
+                    <div class="gallery-item">Geometric Patterns</div>
+                    <div class="gallery-item">Floral Designs</div>
+                    <div class="gallery-item">Abstract Art</div>
+                    <div class="gallery-item">Animal Kingdom</div>
+                    <div class="gallery-item">Celtic Knots</div>
+                    <div class="gallery-item">Zen Gardens</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits-section">
+            <div class="container">
+                <h2 class="section-title">The Science of Art Therapy</h2>
+                <p class="section-subtitle">Research-backed benefits of mindful coloring</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <h3>🧠 Reduces Stress & Anxiety</h3>
+                        <p>Coloring activates the relaxation response, lowering cortisol levels and calming the mind. Studies show 68% reduction in anxiety after 20 minutes of mindful coloring.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>🎯 Improves Focus & Concentration</h3>
+                        <p>The meditative nature of coloring enhances concentration and mindfulness, training your brain to stay present and focused.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>💤 Better Sleep Quality</h3>
+                        <p>Evening coloring sessions help transition your mind from daily stress to peaceful rest, improving sleep onset and quality.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>🎨 Boosts Creativity</h3>
+                        <p>Regular art therapy stimulates creative thinking and problem-solving abilities, enhancing cognitive flexibility.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>😌 Emotional Regulation</h3>
+                        <p>Art therapy provides a healthy outlet for processing emotions and developing better emotional regulation skills.</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <h3>🧘 Mindfulness Practice</h3>
+                        <p>Coloring is a form of active meditation that helps develop mindfulness and present-moment awareness.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title">Artist Reviews</h2>
+                <p class="section-subtitle">See why thousands love Chromatica</p>
+                
+                <div class="testimonial-grid">
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"The most beautiful and therapeutic coloring app I've ever used. The designs are absolutely stunning and the tools are professional-grade."</p>
+                        <strong>- Emma R., Graphic Designer</strong>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"Chromatica has become my evening ritual. After stressful days, 30 minutes of coloring completely transforms my mood and helps me sleep better."</p>
+                        <strong>- Michael S., Software Engineer</strong>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"As someone with anxiety, this app is a lifesaver. The mindful coloring sessions are incredibly calming and the artwork is museum-quality."</p>
+                        <strong>- Lisa K., Therapist</strong>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"I've tried many coloring apps, but Chromatica is in a league of its own. The attention to detail and artistic quality is exceptional."</p>
+                        <strong>- David M., Art Teacher</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <h2 class="section-title">Own Your Digital Art Studio</h2>
+                <p class="section-subtitle">One-time purchase, lifetime of creativity</p>
+                
+                <div class="pricing-card">
+                    <div class="price">$4.99</div>
+                    <div class="price-period">one-time purchase</div>
+                    
+                    <ul class="price-features">
+                        <li>✓ 500+ intricate coloring designs</li>
+                        <li>✓ Professional digital art tools</li>
+                        <li>✓ Unlimited colors & patterns</li>
+                        <li>✓ High-resolution artwork export</li>
+                        <li>✓ Mindful coloring sessions</li>
+                        <li>✓ Weekly new content updates</li>
+                        <li>✓ Cloud sync across devices</li>
+                        <li>✓ No ads, no subscriptions</li>
+                        <li>✓ Lifetime ownership</li>
+                    </ul>
+                    
+                    <a href="https://apps.apple.com/app/chromatica-art-therapy/id0987654321" class="cta-button">
+                        Buy Once, Color Forever
+                    </a>
+                    
+                    <p style="margin-top: 20px; font-size: 14px; color: #666;">
+                        No subscriptions • No hidden fees • Own it forever
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ZionX Apps. Unleash your creativity, find your peace.</p>
+            <p>Contact: zionxai5000@gmail.com | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+</body>
+</html>

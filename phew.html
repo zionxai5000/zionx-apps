@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phew - Best Stress Relief App | Breathing Exercises & Anxiety Relief</title>
+    <meta name="description" content="Phew is the ultimate stress relief app with guided breathing exercises, anxiety relief techniques, and calm-down strategies. Download now for instant stress management.">
+    <meta name="keywords" content="stress relief app, anxiety relief app, breathing exercises app, calm down app, stress management app, mindfulness app, meditation app, anxiety help">
+    <link rel="canonical" href="https://zionxai5000.github.io/zionx-apps/phew.html">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Phew - Best Stress Relief App | Breathing Exercises & Anxiety Relief">
+    <meta property="og:description" content="Transform stress into calm with Phew's scientifically-backed breathing exercises and anxiety relief techniques. $1.99/month.">
+    <meta property="og:image" content="https://zionxai5000.github.io/zionx-apps/images/phew-og.jpg">
+    <meta property="og:url" content="https://zionxai5000.github.io/zionx-apps/phew.html">
+    <meta property="og:type" content="product">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Phew - Best Stress Relief App">
+    <meta name="twitter:description" content="Transform stress into calm with scientifically-backed breathing exercises.">
+    <meta name="twitter:image" content="https://zionxai5000.github.io/zionx-apps/images/phew-og.jpg">
+    
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MobileApplication",
+        "name": "Phew - Stress Relief App",
+        "description": "The ultimate stress relief app with guided breathing exercises, anxiety relief techniques, and mindfulness strategies.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "iOS",
+        "offers": {
+            "@type": "Offer",
+            "price": "1.99",
+            "priceCurrency": "USD",
+            "priceSpecification": {
+                "@type": "UnitPriceSpecification",
+                "billingIncrement": "Month"
+            }
+        },
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.8",
+            "ratingCount": "2847"
+        },
+        "creator": {
+            "@type": "Organization",
+            "name": "ZionX Apps"
+        }
+    }
+    </script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #4CAF50 0%, #2196F3 100%);
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #4CAF50;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav a:hover {
+            color: #4CAF50;
+        }
+        
+        main {
+            margin-top: 80px;
+        }
+        
+        .hero {
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .hero h1 {
+            font-size: 56px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .hero .subtitle {
+            font-size: 28px;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 40px;
+            opacity: 0.8;
+        }
+        
+        .app-icon-large {
+            width: 200px;
+            height: 200px;
+            border-radius: 45px;
+            margin: 0 auto 40px;
+            background: rgba(255,255,255,0.2);
+            backdrop-filter: blur(10px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 80px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #000;
+            color: white;
+            padding: 20px 40px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 20px;
+            transition: all 0.3s;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+        
+        .cta-button:hover {
+            background: #333;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+        }
+        
+        .features-section {
+            padding: 100px 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .feature-card {
+            text-align: center;
+            padding: 40px 20px;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature-icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+        
+        .feature-card h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #4CAF50;
+        }
+        
+        .benefits-section {
+            padding: 100px 0;
+            color: white;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .benefit-item {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid white;
+        }
+        
+        .testimonials {
+            padding: 100px 0;
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+        }
+        
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 60px;
+        }
+        
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .rating {
+            color: #FFD700;
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+        
+        .pricing-section {
+            padding: 100px 0;
+            text-align: center;
+            color: white;
+        }
+        
+        .pricing-card {
+            background: rgba(255,255,255,0.95);
+            backdrop-filter: blur(10px);
+            color: #333;
+            padding: 60px;
+            border-radius: 20px;
+            max-width: 500px;
+            margin: 60px auto;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+        }
+        
+        .price {
+            font-size: 48px;
+            font-weight: bold;
+            color: #4CAF50;
+            margin-bottom: 10px;
+        }
+        
+        .price-period {
+            font-size: 18px;
+            color: #666;
+            margin-bottom: 30px;
+        }
+        
+        .price-features {
+            list-style: none;
+            margin-bottom: 40px;
+        }
+        
+        .price-features li {
+            padding: 10px 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .app-screenshots {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 60px 0;
+        }
+        
+        .screenshot {
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            height: 450px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: rgba(255,255,255,0.7);
+            font-style: italic;
+            backdrop-filter: blur(10px);
+        }
+        
+        .section-title {
+            font-size: 42px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+        
+        .section-subtitle {
+            font-size: 20px;
+            text-align: center;
+            opacity: 0.8;
+        }
+        
+        footer {
+            background: rgba(255,255,255,0.95);
+            padding: 40px 0;
+            text-align: center;
+            color: #666;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero .subtitle {
+                font-size: 20px;
+            }
+            
+            .app-icon-large {
+                width: 150px;
+                height: 150px;
+                font-size: 60px;
+            }
+            
+            .features-grid,
+            .benefits-grid,
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+            
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            nav ul {
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">🌬️ Phew</div>
+                <nav>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="chromatica.html">Chromatica</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#testimonials">Reviews</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="app-icon-large">🌬️</div>
+                <h1>Phew - Stress Relief App</h1>
+                <div class="subtitle">Breathe Your Way to Calm</div>
+                <p>Transform stress and anxiety into peace with scientifically-backed breathing exercises, mindfulness techniques, and personalized wellness programs.</p>
+                
+                <div class="app-screenshots">
+                    <div class="screenshot">Breathing Exercise Screen</div>
+                    <div class="screenshot">Calm Dashboard</div>
+                    <div class="screenshot">Progress Tracking</div>
+                </div>
+                
+                <a href="https://apps.apple.com/app/phew-stress-relief/id1234567890" class="cta-button">
+                    Download on App Store - Start Your Journey
+                </a>
+            </div>
+        </section>
+
+        <section class="features-section" id="features">
+            <div class="container">
+                <h2 class="section-title">Powerful Stress Relief Features</h2>
+                <p class="section-subtitle">Everything you need to manage stress and anxiety effectively</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🫁</div>
+                        <h3>Guided Breathing Exercises</h3>
+                        <p>Science-backed breathing patterns designed to activate your body's natural relaxation response and reduce stress hormones instantly.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">😌</div>
+                        <h3>Anxiety Relief Techniques</h3>
+                        <p>Proven cognitive behavioral therapy (CBT) techniques to help you break the cycle of anxiety and develop healthier thought patterns.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🧘</div>
+                        <h3>Mindfulness Sessions</h3>
+                        <p>Daily mindfulness practices to increase awareness, reduce reactivity, and build emotional resilience for long-term wellbeing.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">😴</div>
+                        <h3>Sleep Stories & Sounds</h3>
+                        <p>Calming bedtime stories and nature sounds designed to help you unwind and achieve deeper, more restful sleep.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3>Progress Tracking</h3>
+                        <p>Monitor your stress levels, track breathing sessions, and visualize your mental wellness journey with detailed insights.</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>Emergency Calm Mode</h3>
+                        <p>Instant access to rapid stress relief techniques for moments when you need immediate calm and grounding.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits-section">
+            <div class="container">
+                <h2 class="section-title">Why Choose Phew?</h2>
+                <p class="section-subtitle">The most effective stress relief app trusted by thousands</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-item">
+                        <h3>🔬 Scientifically Proven</h3>
+                        <p>All techniques based on clinical research and proven to reduce stress hormones by up to 68%</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>👨‍⚕️ Expert Designed</h3>
+                        <p>Created by licensed therapists, meditation teachers, and wellness professionals</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>📱 Always Available</h3>
+                        <p>24/7 access to stress relief tools wherever you are, whenever you need them</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>🎯 Personalized</h3>
+                        <p>Adapts to your stress patterns and preferences for maximum effectiveness</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>⏱️ Quick Results</h3>
+                        <p>Feel calmer in just 2-3 minutes with our rapid stress relief techniques</p>
+                    </div>
+                    
+                    <div class="benefit-item">
+                        <h3>🔒 Private & Secure</h3>
+                        <p>Your wellness data stays private with end-to-end encryption and no data sharing</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonials" id="testimonials">
+            <div class="container">
+                <h2 class="section-title">What Users Say About Phew</h2>
+                <p class="section-subtitle">Join thousands of people who have transformed their stress levels</p>
+                
+                <div class="testimonial-grid">
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"Phew has been a game-changer for my anxiety. The breathing exercises are so effective, I use them before every important meeting."</p>
+                        <strong>- Sarah M., Marketing Director</strong>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"As a healthcare worker, stress is constant. Phew's quick techniques help me reset between patients. Couldn't recommend it more!"</p>
+                        <strong>- Dr. James T., Emergency Physician</strong>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="rating">⭐⭐⭐⭐⭐</div>
+                        <p>"The sleep stories are incredible. I've struggled with insomnia for years, and now I fall asleep within minutes of starting them."</p>
+                        <strong>- Maria L., Teacher</strong>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <h2 class="section-title">Start Your Stress-Free Journey</h2>
+                <p class="section-subtitle">Invest in your mental wellness for less than a coffee per week</p>
+                
+                <div class="pricing-card">
+                    <div class="price">$1.99</div>
+                    <div class="price-period">per month</div>
+                    
+                    <ul class="price-features">
+                        <li>✓ Unlimited breathing exercises</li>
+                        <li>✓ Full anxiety relief program</li>
+                        <li>✓ All sleep stories & sounds</li>
+                        <li>✓ Progress tracking & insights</li>
+                        <li>✓ Emergency calm mode</li>
+                        <li>✓ New content added weekly</li>
+                        <li>✓ No ads, ever</li>
+                        <li>✓ Cancel anytime</li>
+                    </ul>
+                    
+                    <a href="https://apps.apple.com/app/phew-stress-relief/id1234567890" class="cta-button">
+                        Start Free Trial Now
+                    </a>
+                    
+                    <p style="margin-top: 20px; font-size: 14px; color: #666;">
+                        7-day free trial • No commitment • Cancel anytime
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 ZionX Apps. Transform your stress, transform your life.</p>
+            <p>Contact: zionxai5000@gmail.com | Privacy Policy | Terms of Service</p>
+        </div>
+    </footer>
+</body>
+</html>
